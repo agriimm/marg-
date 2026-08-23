@@ -1,4 +1,4 @@
-# MARG — One Route. Every Answer.
+# MARG - one route. every answer.
 
 MARG is a one-step travel companion app concept for the modern Indian traveller - routes, live fares, local transport, stays, food, and emergency SOS, all in one place.
 
