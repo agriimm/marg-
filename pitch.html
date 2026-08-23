@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>The MARG Proposal — Team Pheonix</title>
+<meta name="description" content="Full proposal for MARG: problem statement, technical approach, feasibility, business viability and references." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;650;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">MARG</span>
+      <span class="brand-sub">मार्ग — the path</span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="index.html#prototype">Prototype</a>
+      <a href="index.html#roadmap">Roadmap</a>
+      <a href="pitch.html">Full Proposal</a>
+    </nav>
+    <a class="btn btn-primary nav-cta" href="index.html">← Back Home</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+  </div>
+</header>
+
+<section class="subhero">
+  <div class="container">
+    <span class="eyebrow">Team Pheonix · Metamorphs Hackathon 2026 · Travel &amp; Tourism Track</span>
+    <h1>The MARG Proposal.</h1>
+    <p>Problem statement, technical approach, feasibility, viability and the research behind it — the full case, not just the pitch.</p>
+  </div>
+</section>
+
+<section class="section--tight">
+  <div class="container">
+    <div class="info-panel reveal">
+      <div class="info-row">
+        <div class="k">Problem Statement</div>
+        <div class="v">Development of a travel-related software app that can be installed on mobile phones to capture trip-related information.</div>
+      </div>
+      <div class="info-row">
+        <div class="k">Theme</div>
+        <div class="v">Travel &amp; Tourism</div>
+      </div>
+      <div class="info-row">
+        <div class="k">PS Category</div>
+        <div class="v">Software</div>
+      </div>
+      <div class="info-row">
+        <div class="k">Team Name</div>
+        <div class="v">Team Pheonix</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TECHNICAL APPROACH ============ -->
+<section class="section route">
+  <div class="container">
+    <div class="stop section-head reveal">
+      <span class="eyebrow">Stop 01 — Technical Approach</span>
+      <h2>What it's built on, and how a request moves through it.</h2>
+    </div>
+
+    <div class="stop reveal" style="display:grid; grid-template-columns: 1.15fr 0.85fr; gap:40px; align-items:start;">
+      <div class="grid" style="grid-template-columns:1fr; gap:14px;">
+        <div class="card">
+          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8.5" ry="3"/><path d="M3.5 5v14c0 1.66 3.8 3 8.5 3s8.5-1.34 8.5-3V5"/><path d="M3.5 12c0 1.66 3.8 3 8.5 3s8.5-1.34 8.5-3"/></svg></div>
+          <h3>Backend &amp; Database</h3>
+          <p>Firebase Realtime DB / Firestore. Alternative path: Node.js + Express + MongoDB Atlas.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <h3>GPS &amp; Maps</h3>
+          <p>Google Maps API / Mapbox with the Geolocation API for navigation and tourist places.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 00-4-4H6a4 4 0 00-4 4v2"/><circle cx="8.5" cy="7" r="4"/><polyline points="17 11 19 13 23 9"/></svg></div>
+          <h3>Auth &amp; Consent</h3>
+          <p>Firebase Auth — email, phone OTP and Google — behind an explicit consent screen before any location or personal data is collected.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.5 9a9 9 0 0114.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0020.5 15"/></svg></div>
+          <h3>Data Storage &amp; Sync</h3>
+          <p>Firebase Cloud Storage for media; sync handled automatically. Local caching for low-connectivity routes is scoped for Phase 3.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M7.5 11V7.5a4.5 4.5 0 019 0V11"/></svg></div>
+          <h3>Security &amp; Privacy</h3>
+          <p>Firebase Security Rules, end-to-end encryption for sensitive fields, and an in-app privacy policy (required for Play Store).</p>
+        </div>
+      </div>
+
+      <div>
+        <div class="flow">
+          <div class="flow-step is-endpoint">Start</div>
+          <div class="flow-arrow"><svg viewBox="0 0 16 30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="8" y1="0" x2="8" y2="22"/><polyline points="3 17 8 24 13 17"/></svg></div>
+          <div class="flow-step"><span class="flow-code">01</span>User Login / Consent</div>
+          <div class="flow-arrow"><svg viewBox="0 0 16 30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="8" y1="0" x2="8" y2="22"/><polyline points="3 17 8 24 13 17"/></svg></div>
+          <div class="flow-step"><span class="flow-code">02</span>GPS Location Access</div>
+          <div class="flow-arrow"><svg viewBox="0 0 16 30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="8" y1="0" x2="8" y2="22"/><polyline points="3 17 8 24 13 17"/></svg></div>
+          <div class="flow-step"><span class="flow-code">03</span>Fetch Tourist Data</div>
+          <div class="flow-arrow"><svg viewBox="0 0 16 30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="8" y1="0" x2="8" y2="22"/><polyline points="3 17 8 24 13 17"/></svg></div>
+          <div class="flow-step"><span class="flow-code">04</span>Show Maps, Routes &amp; Info</div>
+          <div class="flow-arrow"><svg viewBox="0 0 16 30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="8" y1="0" x2="8" y2="22"/><polyline points="3 17 8 24 13 17"/></svg></div>
+          <div class="flow-step"><span class="flow-code">05</span>Store / Sync Preferences</div>
+          <div class="flow-arrow"><svg viewBox="0 0 16 30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="8" y1="0" x2="8" y2="22"/><polyline points="3 17 8 24 13 17"/></svg></div>
+          <div class="flow-step"><span class="flow-code">06</span>Apply Security &amp; Privacy Rules</div>
+          <div class="flow-arrow"><svg viewBox="0 0 16 30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="8" y1="0" x2="8" y2="22"/><polyline points="3 17 8 24 13 17"/></svg></div>
+          <div class="flow-step is-endpoint">End</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="stop card reveal" style="margin-top:28px; background:var(--paper-sunk);">
+      <h3 style="margin-bottom:10px;">Data &amp; integration honesty note</h3>
+      <p style="font-size:14px;">"Fetch Tourist Data" in the hackathon build reads from a static seed dataset for one pilot region. The Phase 2 plan is to connect this step to the Ministry of Tourism's <a href="https://data.tourism.gov.in/" target="_blank" rel="noopener" style="color:var(--teal); font-weight:600;">India Tourism Data Portal</a> — a free, public, official dataset — rather than an unnamed "government data" claim.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FEASIBILITY ============ -->
+<section class="section section--sunk route">
+  <div class="container">
+    <div class="stop section-head reveal">
+      <span class="eyebrow">Stop 02 — Feasibility &amp; Viability</span>
+      <h2>Where this is solid, where it's hard, and how we close the gap.</h2>
+    </div>
+
+    <div class="stop tri reveal">
+      <div class="tri-col tri-col--feasibility">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg></div>
+        <h3>Feasibility</h3>
+        <ul>
+          <li>Domestic tourist visits crossed 2.9B in 2024, up 17.5% YoY — a large, growing base.</li>
+          <li>78.4% of Indian online travel bookings already happen on mobile.</li>
+          <li>Room to add GPS trip meters, itineraries, expense tracking and bookings.</li>
+          <li>Revenue potential via verified-partner commissions (see viability below).</li>
+        </ul>
+      </div>
+      <div class="tri-col tri-col--challenges">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10.3 3.9L1.8 18a2 2 0 001.7 3h17a2 2 0 001.7-3L13.7 3.9a2 2 0 00-3.4 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></div>
+        <h3>Challenges</h3>
+        <ul>
+          <li>Data security &amp; privacy — protecting identity, location and payment details.</li>
+          <li>Accurate information — real-time updates on travel, hotels, flights.</li>
+          <li>Trustworthiness — new apps struggle against established competitors.</li>
+          <li>User engagement — users uninstall apps that stop being useful.</li>
+        </ul>
+      </div>
+      <div class="tri-col tri-col--solutions">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.1V12a10 10 0 11-5.9-9.1"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
+        <h3>Solutions</h3>
+        <ul>
+          <li>Enhanced security — 2FA, secure payments, encryption.</li>
+          <li>Build trust — verified-provider partnerships, real reviews.</li>
+          <li>Phased features — ship the MVP loop first, layer in AI planning and offline mode once the core is proven.</li>
+          <li>Real-time info — API integrations rolled out as partners are confirmed.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RESEARCH & REFERENCES ============ -->
+<section class="section route">
+  <div class="container">
+    <div class="stop section-head reveal">
+      <span class="eyebrow">Stop 03 — Research &amp; References</span>
+      <h2>What this proposal actually stands on.</h2>
+    </div>
+
+    <div class="stop ref-list reveal">
+      <div class="ref-item">
+        <div>
+          <a href="https://data.tourism.gov.in/" target="_blank" rel="noopener">India Tourism Data Portal — Ministry of Tourism, Govt. of India</a>
+          <p>Official, free, public tourism dataset — the named source for our Phase 2 government-data integration.</p>
+        </div>
+        <span class="src">data.tourism.gov.in</span>
+      </div>
+      <div class="ref-item">
+        <div>
+          <a href="https://tourism.gov.in/sites/default/files/2025-09/India%20Tourism%20Data%20Compendium%202025.pdf" target="_blank" rel="noopener">India Tourism Data Compendium 2025 — Ministry of Tourism</a>
+          <p>Source for domestic tourist visit volumes and year-on-year growth figures cited on this site.</p>
+        </div>
+        <span class="src">tourism.gov.in</span>
+      </div>
+      <div class="ref-item">
+        <div>
+          <a href="https://www.imarcgroup.com/india-online-travel-market" target="_blank" rel="noopener">India Online Travel Market Report — IMARC Group</a>
+          <p>Source for the mobile-booking share (78.4%) referenced in Feasibility.</p>
+        </div>
+        <span class="src">imarcgroup.com</span>
+      </div>
+      <div class="ref-item">
+        <div>
+          <a href="https://www.unwto.org" target="_blank" rel="noopener">UNWTO — World Tourism Organization</a>
+          <p>Global tourism benchmarks and sustainable-tourism framing.</p>
+        </div>
+        <span class="src">unwto.org</span>
+      </div>
+      <div class="ref-item">
+        <div>
+          <a href="https://developers.google.com/maps" target="_blank" rel="noopener">Google Maps Platform</a>
+          <p>Routing, geolocation and mapping API used in the technical approach.</p>
+        </div>
+        <span class="src">developers.google.com</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TEAM ============ -->
+<section class="section section--dark">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow eyebrow--on-dark">Team Pheonix</span>
+      <h2>Four people, one route.</h2>
+    </div>
+    <div class="team-grid reveal">
+      <div class="team-card"><div class="initial">PJ</div><div class="name">Parth Jaiswal</div></div>
+      <div class="team-card"><div class="initial">AM</div><div class="name">Agrim Mishra</div></div>
+      <div class="team-card"><div class="initial">VS</div><div class="name">Vivek Kumar Shaw</div></div>
+      <div class="team-card"><div class="initial">CR</div><div class="name">Chandan Rai</div></div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <span class="brand-mark">MARG</span>
+        <p style="margin-top:10px; max-width:32ch; font-size:13.5px; color:#a9c9c0;">A one-step travel companion for the modern Indian traveller.</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h5>Site</h5>
+          <a href="index.html">Home</a>
+          <a href="index.html#prototype">Prototype</a>
+          <a href="index.html#roadmap">Roadmap</a>
+        </div>
+        <div class="footer-col">
+          <h5>Team Pheonix</h5>
+          <span>Parth Jaiswal</span>
+          <span>Agrim Mishra</span>
+          <span>Vivek Kumar Shaw</span>
+          <span>Chandan Rai</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>Metamorphs Hackathon 2026 · Travel &amp; Tourism Track</span>
+      <span>Built by Team Pheonix</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

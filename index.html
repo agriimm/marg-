@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>MARG — One Route. Every Answer.</title>
+<meta name="description" content="MARG is a one-step travel companion for the modern Indian traveller — routes, live fares, local transport, stays, food and emergency SOS, in one app. Team Pheonix, Metamorphs Hackathon 2026." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;650;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">MARG</span>
+      <span class="brand-sub">मार्ग — the path</span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="#prototype">Prototype</a>
+      <a href="#roadmap">Roadmap</a>
+      <a href="pitch.html">Full Proposal</a>
+    </nav>
+    <a class="btn btn-primary nav-cta" href="pitch.html">Read the Proposal</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">Team Pheonix · Metamorphs Hackathon 2026 · Travel &amp; Tourism</span>
+      <h1>One route.<br />Every <span class="italic">answer.</span></h1>
+      <p class="lede">MARG captures everything a trip actually needs — routes, live fares, local transport, stays, food and safety — in one place, built toward integration with official tourism data.</p>
+
+      <div class="hero-status">
+        <span class="badge badge--live">MVP scope — buildable now</span>
+        <span class="badge badge--phase2">Live data &amp; gov. integration — Phase 2</span>
+      </div>
+
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="pitch.html">Read the Full Proposal</a>
+        <a class="btn btn-ghost" href="#prototype">View Prototype Screens</a>
+      </div>
+
+      <p class="hero-credit">Team Pheonix — Parth Jaiswal · Agrim Mishra · Vivek Kumar Shaw · Chandan Rai</p>
+    </div>
+
+    <div class="route-map" aria-hidden="true">
+      <svg viewBox="0 0 360 460" xmlns="http://www.w3.org/2000/svg">
+        <path class="route-path" d="M48,54 C150,40 190,140 272,140 C330,140 60,220 96,296 C130,360 250,330 296,408" />
+        <g>
+          <circle class="route-pin-ring" cx="48" cy="54" r="9"/><circle class="route-pin-dot" cx="48" cy="54" r="3.4"/>
+          <text class="route-map-label" x="66" y="50">Route</text>
+          <text class="route-map-sub" x="66" y="64">best path, live traffic</text>
+        </g>
+        <g>
+          <circle class="route-pin-ring" cx="272" cy="140" r="9"/><circle class="route-pin-dot" cx="272" cy="140" r="3.4"/>
+          <text class="route-map-label" x="150" y="118">Fare</text>
+          <text class="route-map-sub" x="150" y="132">what it should really cost</text>
+        </g>
+        <g>
+          <circle class="route-pin-ring" cx="96" cy="296" r="9"/><circle class="route-pin-dot" cx="96" cy="296" r="3.4"/>
+          <text class="route-map-label" x="114" y="292">Stay &amp; Food</text>
+          <text class="route-map-sub" x="114" y="306">honest, local picks</text>
+        </g>
+        <g>
+          <circle class="route-pin-ring" cx="296" cy="408" r="9"/><circle class="route-pin-dot" cx="296" cy="408" r="3.4"/>
+          <text class="route-map-label" x="180" y="404" text-anchor="end">SOS</text>
+          <text class="route-map-sub" x="180" y="418" text-anchor="end">help, wherever signal reaches</text>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="section route" id="services">
+  <div class="container">
+    <div class="stop section-head reveal">
+      <span class="eyebrow">Stop 01 — Services</span>
+      <h2>Everything the trip needs, nowhere else to check.</h2>
+      <p>Six services cover the questions every traveller actually asks along the way.</p>
+    </div>
+
+    <div class="stop grid grid-3 reveal">
+      <div class="card">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.6"/><circle cx="18" cy="18" r="2.6"/><path d="M8 8c2 4 6 4 8 8"/></svg></div>
+        <h3>Smart Routes &amp; Traffic</h3>
+        <p>Best route suggestions with live traffic, recalculated as conditions change.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M16.2 7.8l-2.1 6.3-6.3 2.1 2.1-6.3z"/></svg></div>
+        <h3>Navigation Support</h3>
+        <p>Turn-by-turn guidance to any destination, down to the last unnamed lane.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="6.5" width="17" height="10" rx="2.4"/><path d="M3.5 11.5h17"/><circle cx="7.5" cy="19" r="1.6"/><circle cx="16.5" cy="19" r="1.6"/></svg></div>
+        <h3>Local Transport</h3>
+        <p>Bus, metro, auto, shared jeep — every way to actually reach the place.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9a2.2 2.2 0 012.2-2.2h13.6A2.2 2.2 0 0121 9v8a2.2 2.2 0 01-2.2 2.2H5.2A2.2 2.2 0 013 17z"/><path d="M15.5 13h3"/></svg></div>
+        <h3>Real-Time Travel Costs</h3>
+        <p>Live fare and expense details as you travel, so nobody quotes a tourist price.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 00-4-4H6a4 4 0 00-4 4v2"/><circle cx="10" cy="7" r="4"/><path d="M22.5 21v-2a4 4 0 00-3-3.87"/><path d="M15.5 3.13a4 4 0 010 7.75"/></svg></div>
+        <h3>Share &amp; Connect</h3>
+        <p>Post experiences, read real ones, and find companion travellers on your route.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 2v8a2 2 0 002 2 2 2 0 002-2V2"/><path d="M6 12v10"/><path d="M18 2c-2 0-4 2-4 6v4h4z"/><path d="M18 12v10"/></svg></div>
+        <h3>Stay &amp; Food Info</h3>
+        <p>Curated nearby stays and the food locals actually eat, with honest budgets.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DIFFERENTIATORS ============ -->
+<section class="section section--sunk route">
+  <div class="container">
+    <div class="stop section-head reveal">
+      <span class="eyebrow">Stop 02 — What Sets MARG Apart</span>
+      <h2>Built for how India actually travels.</h2>
+      <p>Not a generic OTA clone — these are the gaps we saw in every existing travel app.</p>
+    </div>
+
+    <div class="stop grid grid-4 reveal">
+      <div class="card">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 010 18M12 3a15 15 0 000 18"/></svg></div>
+        <h3>Multilingual</h3>
+        <p>Content and navigation in regional languages, not just English.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 2v8a2 2 0 002 2 2 2 0 002-2V2"/><path d="M6 12v10"/><path d="M18 2c-2 0-4 2-4 6v4h4z"/><path d="M18 12v10"/></svg></div>
+        <h3>Fair Fares</h3>
+        <p>Authentic local food picks and transparent transport pricing.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20a7 7 0 01-1.2-13.9C15.5 5 17 4.5 21 3c-.5 4-1.5 6-3 9-2 3-6 3.5-7 8z"/><path d="M2 21c0-3 1.85-5.36 5.08-6"/></svg></div>
+        <h3>Anti Over-Tourism</h3>
+        <p>Suggests less-crowded alternatives when a destination is saturated.</p>
+        <span class="badge badge--phase2" style="margin-top:12px;">Phase 2</span>
+      </div>
+      <div class="card">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10.3 3.9L1.8 18a2 2 0 001.7 3h17a2 2 0 001.7-3L13.7 3.9a2 2 0 00-3.4 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></div>
+        <h3>Emergency SOS</h3>
+        <p>Instant help and real-time traveller safety, wherever the signal reaches.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROTOTYPE ============ -->
+<section class="section route" id="prototype">
+  <div class="container">
+    <div class="stop section-head reveal">
+      <span class="eyebrow">Stop 03 — Prototype</span>
+      <h2>Three core screens, wireframed.</h2>
+      <p>Concept wireframes for the hackathon build — not final UI, but the shape of the actual product.</p>
+    </div>
+
+    <div class="stop phones reveal">
+      <div>
+        <div class="phone">
+          <div class="phone-screen">
+            <div class="phone-notch"></div>
+            <div class="mock-topbar"><span>9:41</span><span>MARG</span></div>
+            <div class="mock-map">
+              <svg viewBox="0 0 200 220" xmlns="http://www.w3.org/2000/svg">
+                <path d="M20,190 C60,140 40,90 100,70 C150,52 140,20 180,20" fill="none" stroke="#0f5c56" stroke-width="3" stroke-dasharray="6 7" stroke-linecap="round"/>
+              </svg>
+              <span class="mock-pin" style="left:16px; top:182px;"></span>
+              <span class="mock-pin" style="left:172px; top:16px;"></span>
+            </div>
+            <div class="mock-card">
+              <div class="t">Manali → Kasol</div>
+              <div class="s">3h 40m · via NH3 · light traffic</div>
+            </div>
+          </div>
+        </div>
+        <p class="phone-caption"><b>Route Home</b> — live map + suggested path</p>
+      </div>
+
+      <div>
+        <div class="phone">
+          <div class="phone-screen">
+            <div class="phone-notch"></div>
+            <div class="mock-topbar"><span>9:41</span><span>Fares</span></div>
+            <div class="mock-row"><span>Shared Jeep</span><span class="fare">₹180</span></div>
+            <div class="mock-row"><span>State Bus</span><span class="fare">₹95</span></div>
+            <div class="mock-row"><span>Auto (local)</span><span class="fare">₹250</span></div>
+            <div class="mock-card">
+              <div class="t">Stay tonight — Old Manali</div>
+              <div class="s">Guesthouse · ₹900/night · 4.3 local rating</div>
+            </div>
+          </div>
+        </div>
+        <p class="phone-caption"><b>Fares &amp; Stay</b> — live cost, no surprises</p>
+      </div>
+
+      <div>
+        <div class="phone">
+          <div class="phone-screen">
+            <div class="phone-notch"></div>
+            <div class="mock-topbar"><span>9:41</span><span>Safety</span></div>
+            <div class="mock-card">
+              <div class="t">Trip shared with 2 contacts</div>
+              <div class="s">Live location · auto-updates every 5 min</div>
+            </div>
+            <div class="mock-sos">
+              <div class="big">HOLD FOR SOS</div>
+              <div class="small">Alerts contacts + nearest help point</div>
+            </div>
+          </div>
+        </div>
+        <p class="phone-caption"><b>Safety</b> — emergency SOS, one hold away</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ IMPACT ============ -->
+<section class="section section--sunk route">
+  <div class="container">
+    <div class="stop section-head reveal">
+      <span class="eyebrow">Stop 04 — Impact</span>
+      <h2>What changes when a trip has one answer, not ten tabs.</h2>
+    </div>
+
+    <div class="stop grid grid-4 reveal">
+      <div class="card">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15.5 14"/></svg></div>
+        <h3>Time-Efficient Travel</h3>
+        <p>Avoids delays with smarter routes.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 010 18M12 3a15 15 0 000 18"/></svg></div>
+        <h3>Inclusive Experience</h3>
+        <p>Breaks language barriers for all users.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+        <h3>Safe &amp; Reliable</h3>
+        <p>Shared details build trust and security.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l1-5h16l1 5"/><path d="M4 9v10a1 1 0 001 1h14a1 1 0 001-1V9"/><path d="M9.5 21v-6h5v6"/></svg></div>
+        <h3>Boosts Local Economy</h3>
+        <p>Supports small vendors and transport providers.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20a7 7 0 01-1.2-13.9C15.5 5 17 4.5 21 3c-.5 4-1.5 6-3 9-2 3-6 3.5-7 8z"/><path d="M2 21c0-3 1.85-5.36 5.08-6"/></svg></div>
+        <h3>Sustainable Tourism</h3>
+        <p>Balances crowd flow, protects destinations.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="7.5" width="19" height="13" rx="2"/><path d="M15.5 20.5V5.3a2 2 0 00-2-2h-3a2 2 0 00-2 2v15.2"/></svg></div>
+        <h3>Hassle-Free Planning</h3>
+        <p>Route, stay and food — all in one place.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 01-8.5 8.4A8.4 8.4 0 018 18.6L3 20l1.4-5A8.4 8.4 0 0112.5 3a8.4 8.4 0 018.5 8.5z"/></svg></div>
+        <h3>Community Insights</h3>
+        <p>Authentic reviews guide fellow travellers.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BENEFITS ============ -->
+<section class="section route">
+  <div class="container">
+    <div class="stop section-head reveal">
+      <span class="eyebrow">Stop 05 — Benefits</span>
+      <h2>Three ways the value adds up.</h2>
+    </div>
+    <div class="stop grid grid-3 reveal">
+      <div class="card card--dark">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg></div>
+        <h3>Economical</h3>
+        <p>Real-time fares, in-budget stay and food information.</p>
+      </div>
+      <div class="card card--dark">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 00-4-4H6a4 4 0 00-4 4v2"/><circle cx="10" cy="7" r="4"/><path d="M22.5 21v-2a4 4 0 00-3-3.87"/><path d="M15.5 3.13a4 4 0 010 7.75"/></svg></div>
+        <h3>Social</h3>
+        <p>Trustworthy, experience-based information from real travellers.</p>
+      </div>
+      <div class="card card--dark">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20a7 7 0 01-1.2-13.9C15.5 5 17 4.5 21 3c-.5 4-1.5 6-3 9-2 3-6 3.5-7 8z"/><path d="M2 21c0-3 1.85-5.36 5.08-6"/></svg></div>
+        <h3>Environmental</h3>
+        <p>Efficient resource use, promotes sustainable travel.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ROADMAP / HONESTY SECTION ============ -->
+<section class="section section--dark route" id="roadmap">
+  <div class="container">
+    <div class="stop section-head reveal">
+      <span class="eyebrow eyebrow--on-dark">Stop 06 — What's Real, What's Next</span>
+      <h2>We'd rather show you the roadmap than oversell the demo.</h2>
+      <p>Every claim above maps to one of three phases. Nothing here is vapourware dressed up as done.</p>
+    </div>
+
+    <div class="stop roadmap reveal">
+      <div class="phase-card">
+        <span class="badge badge--live">Phase 0 — Hackathon build</span>
+        <h4>Buildable this weekend</h4>
+        <ul>
+          <li>Route search + turn-by-turn via Google Maps / Mapbox API</li>
+          <li>Firebase Auth with explicit consent screen</li>
+          <li>Static local-transport &amp; stay listings for one pilot region</li>
+          <li>SOS button — shares live location with saved contacts</li>
+        </ul>
+      </div>
+      <div class="phase-card">
+        <span class="badge badge--phase2">Phase 2 — Pilot-ready</span>
+        <h4>Real data, real fares</h4>
+        <ul>
+          <li>Integration with the Ministry of Tourism's open India Tourism Data Portal</li>
+          <li>Partner-fed live fares from local transport operators</li>
+          <li>Regional-language content (2 languages to start)</li>
+          <li>Community reviews &amp; companion-traveller matching</li>
+        </ul>
+      </div>
+      <div class="phase-card">
+        <span class="badge badge--phase3">Phase 3 — Scale</span>
+        <h4>Smarter, wider</h4>
+        <ul>
+          <li>Rules-based trip planner first, ML-personalised recommendations next</li>
+          <li>Over-tourism balancing across more destinations</li>
+          <li>Offline-first caching for low-connectivity routes</li>
+          <li>State tourism board &amp; verified-operator partnerships</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="stop stat-strip reveal" style="margin-top:56px;">
+      <div class="stat">
+        <b>2.9B+</b>
+        <span>domestic tourist visits in India in 2024, up 17.5% YoY</span>
+        <span class="src">Ministry of Tourism, Govt. of India</span>
+      </div>
+      <div class="stat">
+        <b>78.4%</b>
+        <span>of Indian online travel bookings now happen on mobile</span>
+        <span class="src">IMARC Group, India Online Travel Market, 2025</span>
+      </div>
+      <div class="stat">
+        <b>99%</b>
+        <span>of trips Indians take are domestic, not international</span>
+        <span class="src">"How India Travels," Booking.com × McKinsey</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW IT SUSTAINS ITSELF ============ -->
+<section class="section route">
+  <div class="container">
+    <div class="stop section-head reveal">
+      <span class="eyebrow">Stop 07 — How It Sustains Itself</span>
+      <h2>Free for travellers. No paywall, no data resale.</h2>
+      <p>Core route, fare and safety features stay free. MARG earns a small, disclosed commission only when a traveller books through a verified partner — never from user data.</p>
+    </div>
+    <div class="stop grid grid-3 reveal">
+      <div class="card">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 00-4-4H6a4 4 0 00-4 4v2"/><circle cx="10" cy="7" r="4"/><path d="M22.5 21v-2a4 4 0 00-3-3.87"/><path d="M15.5 3.13a4 4 0 010 7.75"/></svg></div>
+        <h3>Who it's for</h3>
+        <p>Individual travellers first; state tourism boards and NGO partners as data &amp; distribution allies from Phase 2.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg></div>
+        <h3>How it earns</h3>
+        <p>Disclosed commission on verified partner bookings (stays, transport). No ads, no subscriptions, no selling location data.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 00-4-4H6a4 4 0 00-4 4v2"/><circle cx="10" cy="7" r="4"/><polyline points="18.5 11 20.5 13 24 8.5"/></svg></div>
+        <h3>Why it holds up</h3>
+        <p>Offline-tolerant design and a thin, modular backend keep infra costs low — sustainable on a pilot budget, not just a demo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="section--tight">
+  <div class="container">
+    <div class="cta-band reveal">
+      <h3>See the technical approach, feasibility, and full research behind MARG.</h3>
+      <a class="btn btn-primary" href="pitch.html">Read the Full Proposal →</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <span class="brand-mark">MARG</span>
+        <p style="margin-top:10px; max-width:32ch; font-size:13.5px; color:#a9c9c0;">A one-step travel companion for the modern Indian traveller.</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h5>Site</h5>
+          <a href="index.html">Home</a>
+          <a href="pitch.html">Full Proposal</a>
+          <a href="#prototype">Prototype</a>
+        </div>
+        <div class="footer-col">
+          <h5>Team Pheonix</h5>
+          <span>Parth Jaiswal</span>
+          <span>Agrim Mishra</span>
+          <span>Vivek Kumar Shaw</span>
+          <span>Chandan Rai</span>
+        </div>
+        <div class="footer-col">
+          <h5>References</h5>
+          <a href="https://data.tourism.gov.in/" target="_blank" rel="noopener">India Tourism Data Portal</a>
+          <a href="https://www.unwto.org" target="_blank" rel="noopener">UNWTO</a>
+          <a href="https://developers.google.com/maps" target="_blank" rel="noopener">Google Maps Platform</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>Metamorphs Hackathon 2026 · Travel &amp; Tourism Track</span>
+      <span>Built by Team Pheonix</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
